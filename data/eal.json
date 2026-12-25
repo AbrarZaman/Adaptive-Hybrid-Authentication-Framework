@@ -1,0 +1,85 @@
+{
+ "reasons": {
+  "rule": {
+   "decisions": 1627,
+   "to_qkd": 818,
+   "explained_pct": 99.93853718500307,
+   "explained_to_qkd_pct": 99.87775061124694,
+   "explained_to_pq_pct": 100.0,
+   "unexplained_same_bins": 0,
+   "unexplained_new_bins": 0,
+   "cause_counts": {
+    "THREAT_ROSE": 763,
+    "THREAT_FELL": 809,
+    "QBER_ROSE": 54,
+    "QBER_FELL": 0,
+    "KEY_ROSE": 0,
+    "KEY_FELL": 0
+   }
+  },
+  "rl": {
+   "decisions": 146976,
+   "to_qkd": 73497,
+   "explained_pct": 49.85848029610276,
+   "explained_to_qkd_pct": 44.297046137937606,
+   "explained_to_pq_pct": 55.42127682739286,
+   "unexplained_same_bins": 54730,
+   "unexplained_new_bins": 18966,
+   "cause_counts": {
+    "THREAT_ROSE": 8864,
+    "THREAT_FELL": 8483,
+    "QBER_ROSE": 599,
+    "QBER_FELL": 275,
+    "KEY_ROSE": 23452,
+    "KEY_FELL": 32064
+   }
+  }
+ },
+ "verifier": {
+  "correct": {
+   "n": 200,
+   "basic": 200,
+   "causal": 200
+  },
+  "invented number": {
+   "n": 200,
+   "basic": 0,
+   "causal": 0
+  },
+  "wrong protocol": {
+   "n": 200,
+   "basic": 0,
+   "causal": 0
+  },
+  "unretrieved precaution": {
+   "n": 200,
+   "basic": 0,
+   "causal": 0
+  },
+  "wrong cause": {
+   "n": 200,
+   "basic": 200,
+   "causal": 0
+  },
+  "wrong cause, indirect wording": {
+   "n": 200,
+   "basic": 200,
+   "causal": 0
+  },
+  "wrong direction": {
+   "n": 200,
+   "basic": 200,
+   "causal": 0
+  },
+  "negated true cause": {
+   "n": 200,
+   "basic": 200,
+   "causal": 200
+  },
+  "correct, indirect wording": {
+   "n": 200,
+   "basic": 200,
+   "causal": 0
+  }
+ }
+}

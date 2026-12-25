@@ -1,0 +1,4 @@
+__pycache__/
+*.gguf
+figs/
+data/llm_extract_cache.json

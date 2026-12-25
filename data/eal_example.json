@@ -1,0 +1,21 @@
+{
+ "record": {
+  "t_s": 712,
+  "prev": "hybrid PQC",
+  "new": "QKD-mixed",
+  "threat": "high",
+  "qber": "nominal",
+  "key_buffer": "ok",
+  "cpu": "nominal",
+  "causes": [
+   "KEY_ROSE"
+  ]
+ },
+ "output": {
+  "explanation": "At t=712 s the system switched from hybrid PQC to QKD-mixed because the QKD key buffer filled.",
+  "precaution_ids": [
+   "P04"
+  ],
+  "source": "fallback"
+ }
+}

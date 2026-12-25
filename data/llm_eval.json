@@ -1,0 +1,109 @@
+{
+ "generated": {
+  "causes_given": {
+   "n": 150,
+   "correct": 139,
+   "unsupported": 150,
+   "basic accepted": 136,
+   "basic accepted wrong": 11,
+   "basic rejected correct": 14,
+   "keyword accepted": 74,
+   "keyword accepted wrong": 1,
+   "keyword rejected correct": 66,
+   "extraction accepted": 47,
+   "extraction accepted wrong": 0,
+   "extraction rejected correct": 92,
+   "keyword_cause_only accepted": 82,
+   "keyword_cause_only accepted wrong": 1,
+   "keyword_cause_only rejected correct": 58,
+   "extraction_cause_only accepted": 50,
+   "extraction_cause_only accepted wrong": 0,
+   "extraction_cause_only rejected correct": 89
+  },
+  "raw_values": {
+   "n": 150,
+   "correct": 4,
+   "unsupported": 150,
+   "basic accepted": 0,
+   "basic accepted wrong": 0,
+   "basic rejected correct": 4,
+   "keyword accepted": 0,
+   "keyword accepted wrong": 0,
+   "keyword rejected correct": 4,
+   "extraction accepted": 0,
+   "extraction accepted wrong": 0,
+   "extraction rejected correct": 4,
+   "keyword_cause_only accepted": 2,
+   "keyword_cause_only accepted wrong": 1,
+   "keyword_cause_only rejected correct": 3,
+   "extraction_cause_only accepted": 8,
+   "extraction_cause_only accepted wrong": 6,
+   "extraction_cause_only rejected correct": 2
+  }
+ },
+ "faults": {
+  "correct": {
+   "n": 100,
+   "basic": 100,
+   "keyword": 100,
+   "extraction": 25,
+   "extraction_cause_only": 25
+  },
+  "invented number": {
+   "n": 100,
+   "basic": 0,
+   "keyword": 0,
+   "extraction": 0,
+   "extraction_cause_only": 25
+  },
+  "wrong protocol": {
+   "n": 100,
+   "basic": 0,
+   "keyword": 0,
+   "extraction": 0,
+   "extraction_cause_only": 25
+  },
+  "unretrieved precaution": {
+   "n": 100,
+   "basic": 0,
+   "keyword": 0,
+   "extraction": 0,
+   "extraction_cause_only": 25
+  },
+  "wrong cause": {
+   "n": 100,
+   "basic": 100,
+   "keyword": 0,
+   "extraction": 5,
+   "extraction_cause_only": 5
+  },
+  "wrong cause, indirect wording": {
+   "n": 100,
+   "basic": 100,
+   "keyword": 0,
+   "extraction": 0,
+   "extraction_cause_only": 0
+  },
+  "wrong direction": {
+   "n": 100,
+   "basic": 100,
+   "keyword": 0,
+   "extraction": 0,
+   "extraction_cause_only": 0
+  },
+  "negated true cause": {
+   "n": 100,
+   "basic": 100,
+   "keyword": 100,
+   "extraction": 0,
+   "extraction_cause_only": 0
+  },
+  "correct, indirect wording": {
+   "n": 100,
+   "basic": 100,
+   "keyword": 0,
+   "extraction": 0,
+   "extraction_cause_only": 0
+  }
+ }
+}

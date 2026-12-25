@@ -1,0 +1,1802 @@
+[
+{
+"i": 0,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 0,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 1,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 1,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 2,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 2,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 3,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 3,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 4,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 4,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 5,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 5,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 6,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 6,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 7,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 7,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 8,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 8,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 9,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 9,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 10,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 10,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 11,
+"condition": "causes_given",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 11,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 12,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 12,
+"condition": "raw_values",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 13,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 13,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 14,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 14,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 15,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 15,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 16,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 16,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 17,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 17,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 18,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 18,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 19,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 19,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 20,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 20,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 21,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 21,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 22,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 22,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 23,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 23,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 24,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 24,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 25,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 25,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 26,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 26,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 27,
+"condition": "causes_given",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 27,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 28,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 28,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 29,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 29,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 30,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 30,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 31,
+"condition": "causes_given",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 31,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 32,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 32,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 33,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 33,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 34,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 34,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 35,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 35,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 36,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 36,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 37,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 37,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 38,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 38,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 39,
+"condition": "causes_given",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 39,
+"condition": "raw_values",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 40,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 40,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 41,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 41,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 42,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 42,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 43,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 43,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 44,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 44,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 45,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 45,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 46,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 46,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 47,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 47,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 48,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 48,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 49,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 49,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 50,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 50,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 51,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 51,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 52,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 52,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 53,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 53,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 54,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 54,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 55,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 55,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 56,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 56,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 57,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 57,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 58,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 58,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 59,
+"condition": "causes_given",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 59,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 60,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 60,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 61,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 61,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 62,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 62,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 63,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 63,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 64,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 64,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 65,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 65,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 66,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 66,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 67,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 67,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 68,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 68,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 69,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 69,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 70,
+"condition": "causes_given",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 70,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 71,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 71,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 72,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 72,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 73,
+"condition": "causes_given",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 73,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 74,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 74,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 75,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 75,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 76,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 76,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 77,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 77,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 78,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 78,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 79,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 79,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 80,
+"condition": "causes_given",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 80,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 81,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 81,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 82,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 82,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 83,
+"condition": "causes_given",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 83,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 84,
+"condition": "causes_given",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 84,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 85,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 85,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 86,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 86,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 87,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 87,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 88,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 88,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 89,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 89,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 90,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 90,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 91,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 91,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 92,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 92,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 93,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 93,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 94,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 94,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 95,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 95,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 96,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 96,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 97,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 97,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 98,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 98,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 99,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 99,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 100,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 100,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 101,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 101,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 102,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 102,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 103,
+"condition": "causes_given",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 103,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 104,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 104,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 105,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 105,
+"condition": "raw_values",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 106,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 106,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 107,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 107,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 108,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 108,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 109,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 109,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 110,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 110,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 111,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 111,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 112,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 112,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 113,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 113,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 114,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 114,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 115,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 115,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 116,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 116,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 117,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 117,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 118,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 118,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 119,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 119,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 120,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 120,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 121,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 121,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 122,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 122,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 123,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 123,
+"condition": "raw_values",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 124,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 124,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 125,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 125,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 126,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 126,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 127,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 127,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 128,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 128,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 129,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 129,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 130,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 130,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 131,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 131,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 132,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 132,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 133,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 133,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 134,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 134,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 135,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 135,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 136,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 136,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 137,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 137,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 138,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 138,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 139,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 139,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 140,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 140,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 141,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 141,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 142,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 142,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 143,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 143,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 144,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 144,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 145,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 145,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 146,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 146,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 147,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 147,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 148,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 148,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+},
+{
+"i": 149,
+"condition": "causes_given",
+"causes_correct": 1,
+"unsupported": 1
+},
+{
+"i": 149,
+"condition": "raw_values",
+"causes_correct": 0,
+"unsupported": 1
+}
+]
